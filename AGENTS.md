@@ -15,7 +15,7 @@ components, so the library works in React, Vue, Angular, Solid.js and Next.js.
 pnpm install
 ```
 
-Node >= 20.19.0 (CI runs Node 24). `pnpm` is the package manager; `pnpm-lock.yaml` is committed.
+Node >= 20.19.0 (CI runs Node 24); the e2e suites need Node >= 22.12.0, Puppeteer 26's floor. `pnpm` is the package manager; `pnpm-lock.yaml` is committed.
 
 E2E tests need a Chromium binary that is not installed by default:
 

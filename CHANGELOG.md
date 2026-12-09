@@ -5,11 +5,11 @@ All notable changes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [[0.1.27](https://github.com/multiversx/mx-sdk-dapp-ui/pull/317)] - 2026-12-09
 
 - [Tx display improvements](https://github.com/multiversx/mx-sdk-dapp-ui/pull/316)
 
-  ## [[0.1.26](https://github.com/multiversx/mx-sdk-dapp-ui/pull/315)] - 2026-08-25
+## [[0.1.26](https://github.com/multiversx/mx-sdk-dapp-ui/pull/315)] - 2026-08-25
 
 - [Milisecond tx tracking/animations/toasts](https://github.com/multiversx/mx-sdk-dapp-ui/pull/314)
 

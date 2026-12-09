@@ -16,16 +16,14 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
   run-unit-tests:
     runs-on: ubuntu-latest
     if: ${{ !github.event.pull_request.draft }}
     steps:
-      - name: Fix permissions
-        run: |
-          sudo chown -R $USER:$USER ${{ github.workspace }}
-          sudo chmod -R 755 ${{ github.workspace }}
-        continue-on-error: true
       - uses: actions/checkout@v6
         with:
           ref: ${{ github.ref }}
