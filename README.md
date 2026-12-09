@@ -192,7 +192,7 @@ pnpm test             # spec + e2e tests
 pnpm storybook-dev    # Storybook on http://localhost:6006
 ```
 
-E2E tests run in a real browser and need a Chromium binary:
+E2E tests run in a real browser via Puppeteer, which needs Node.js 22.12.0+ and a Chromium binary:
 
 ```bash
 npx puppeteer browsers install chrome-headless-shell
